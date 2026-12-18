@@ -1,0 +1,33 @@
+Python
+
+print("===== STUDENT MARKS CALCULATOR =====")
+
+name = input("Enter Student Name: ")
+
+english = float(input("Enter English Marks: "))
+maths = float(input("Enter Maths Marks: "))
+python = float(input("Enter Python Marks: "))
+science = float(input("Enter Science Marks: "))
+computer = float(input("Enter Computer Marks: "))
+
+total = english + maths + python + science + computer
+
+percentage = total / 5
+
+print("\n===== STUDENT RESULT =====")
+print("Student Name:", name)
+print("Total Marks:", total, "/ 500")
+print("Percentage:", percentage, "%")
+
+if percentage >= 90:
+    print("Grade: A+")
+elif percentage >= 80:
+    print("Grade: A")
+elif percentage >= 70:
+    print("Grade: B")
+elif percentage >= 60:
+    print("Grade: C")
+elif percentage >= 35:
+    print("Grade: Pass")
+else:
+    print("Grade: Fail")
